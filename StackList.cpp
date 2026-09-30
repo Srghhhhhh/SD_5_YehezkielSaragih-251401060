@@ -5,7 +5,6 @@ struct Node{
     Node *next;
 };
 Node *head=NULL;
-Node *tail=NULL;
 void Insert(int n){
     Node *newnode=new Node();
     newnode->nilai=n;
@@ -13,7 +12,6 @@ void Insert(int n){
 
     if(head==NULL){
         head=newnode;
-        tail=newnode;
     }else{
         newnode->next=head;
         head=newnode;
